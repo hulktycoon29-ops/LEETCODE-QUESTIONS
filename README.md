@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2798-number-of-employees-who-met-the-target](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2974-minimum-number-game](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/3024-type-of-triangle) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Hash Table
 |  |
 | ------- |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2652-sum-multiples](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3024-type-of-triangle](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/3024-type-of-triangle) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Divide and Conquer
 |  |
 | ------- |
