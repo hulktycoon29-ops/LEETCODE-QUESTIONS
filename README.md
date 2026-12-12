@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0485-max-consecutive-ones) |
 | [0561-array-partition](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0561-array-partition) |
+| [0682-baseball-game](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0682-baseball-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0977-squares-of-a-sorted-array) |
 | [1550-three-consecutive-odds](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/1550-three-consecutive-odds) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0445-add-two-numbers-ii) |
+| [0682-baseball-game](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0682-baseball-game) |
 ## Recursion
 |  |
 | ------- |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0258-add-digits) |
+| [0682-baseball-game](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0682-baseball-game) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2974-minimum-number-game](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/2974-minimum-number-game) |
 ## Memoization
