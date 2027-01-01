@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0242-valid-anagram) |
 | [0709-to-lower-case](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/0709-to-lower-case) |
 | [2942-find-words-containing-character](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/2942-find-words-containing-character) |
+| [3019-number-of-changing-keys](https://github.com/hulktycoon29-ops/LEETCODE-QUESTIONS/tree/master/3019-number-of-changing-keys) |
 ## Trie
 |  |
 | ------- |
